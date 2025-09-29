@@ -1,1 +1,12 @@
 @import "tailwindcss";
+
+
+@theme {
+    --color-cream: #F8F7F3;
+    --color-near-black: #0A0A0A;
+    --color-muted-gray: #555555;
+    --color-blurple: #5D5FEF;
+
+    --font-nav: "General Sans", sans-serif;
+    --font-hero: "Satoshi", sans-serif;
+}
