@@ -52,7 +52,7 @@ const Recorder = () => {
   return (
     <div className='w-full flex justify-center items-center'>
         <div className='border-4 w-3/4 min-h-[90vh] my-100 flex flex-col justify-center items-center'>
-            <button onClick={startRecording} disabled={isRecording} className='rounded bg-green-500 border-1 p-2 mb-4'>Start Recording</button>
+            <button onClick={startRecording} disabled={isRecording} className='rounded bg-green-500 border-1 p-2 mb-4 '>Start Recording</button>
             <button onClick={stopRecording} disabled={!isRecording} className='rounded bg-red-500 border-1 p-2'>Stop Recording</button>
             {
                 audioURL && <audio src={audioURL} controls/>    
